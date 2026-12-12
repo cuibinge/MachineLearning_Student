@@ -1,0 +1,18 @@
+{
+  "实验一：线性回归实验/linear_regression.tgz": "f79db61c51b05a1aeb69f899c677da9dbbb3b59bc588b1fb9e7919d415a90100",
+  "实验二：岭回归与Lasso回归实验/california_housing.csv": "94ef369b909f5c725340b512b7c9a05c1550a554b6592d29303990e3ba521a1f",
+  "实验三：随机梯度下降与小批量梯度下降实验/airfoil_self_noise.dat": "10ee06e6cfb27dae6b44213d421d217012fb1f9b697592e73a4e4016b52d425f",
+  "实验四：牛顿迭代与坐标下降实验/auto_mpg.csv": "c14b8b855ea7ee86cb9736bf8caaf281c4685ca08826f3eb2acaccaaf40f0d5a",
+  "实验五：Logistic回归实验/horseColicTest.txt": "19f500e0b2058d0815bb3a5bb35a6114968100110a5d9c5f4cc5742a62bf9768",
+  "实验五：Logistic回归实验/horseColicTraining.txt": "06eb6b699cb486004f96c84ab1617bcd61aef8809fed0f0bb2db7ca4107c86e3",
+  "实验六：Softmax回归实验/data.csv": "11d3618a9d2dba32356c7c5f71ea2c790dcf1bd1ac1f0270f5f520b14329a3b4",
+  "实验七：支持向量机实验/iris.csv": "0ba79ae755c686ee02dfe1d2943772a46ded2433c4fde6dd7ad3b01c41ff5d3d",
+  "实验七：支持向量机实验/wine.csv": "cd80158fad3d1e203d61dae42242620b02dd5f918e637b5f08381e39e7cf5204",
+  "实验八：软间隔支持向量机实验/spamTest.mat": "408de039b59570868ff44aea6b9ebc8af45a21685d1155b4edab6c8178c93731",
+  "实验八：软间隔支持向量机实验/spamTrain.mat": "0a3cd4b24216f9570e868ac5655309d9a1c3c09a86106accc53d7e2c1088a57d",
+  "实验九：决策树实验/bike.csv": "0cf70c35eeb6405a40cc9e124854e2da901fa88fe7374a75d141e7401bf4c857",
+  "实验九：决策树实验/voice.csv": "96303b30acb620724daea3f71cdf27d0ab5818342ab9825add0a7a4e0a898a22",
+  "实验十：神经网络实验/train-images-idx3-ubyte.gz": "3aede38d61863908ad78613f6a32ed271626dd12800ba2636569512369268a84",
+  "实验十：神经网络实验/train-labels-idx1-ubyte.gz": "a04f17134ac03560a47e3764e11b92fc97de4d1bfaf8ba1a3aa29af54cc90845",
+  "实验十一：降维实验/iris.csv": "0ba79ae755c686ee02dfe1d2943772a46ded2433c4fde6dd7ad3b01c41ff5d3d"
+}

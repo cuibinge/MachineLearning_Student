@@ -1,6 +1,7 @@
 import numpy as np
 
 def cross_entropy(y_true, y_pred):
+    y_pred = np.clip(np.asarray(y_pred, dtype=float), 1e-15, 1 - 1e-15)
     return np.average(-y_true * np.log(y_pred) - (1 - y_true) * np.log(1 - y_pred))
 
 def accuracy_score(y_true, y_pred):
@@ -11,38 +12,14 @@ def precision_score(y, z):
     tp = (z * y).sum()
     fp = (z * (1 - y)).sum()
     if tp + fp == 0:
-        return 1.0
+        return 0.0
     else:
         return tp / (tp + fp)
 
-def recall_score(y, z): 
+def recall_score(y, z):
     tp = (z * y).sum()
     fn = ((1 - z) * y).sum()
     if tp + fn == 0:
-        return 1
+        return 0.0
     else:
         return tp / (tp + fn)
-    
-
-             
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

@@ -11,6 +11,7 @@ dependencies:
   - scipy>=1.10
   - jupyterlab>=4
   - notebook>=7
+  - nbformat>=5.9
   - seaborn>=0.12
   - openpyxl>=3.1
   - pip
